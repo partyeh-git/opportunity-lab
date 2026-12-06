@@ -1,23 +1,23 @@
 {
   "season": 2026,
   "week": 13,
-  "reviewedAt": "2026-12-05T21:49:40.270040+00:00",
+  "reviewedAt": "2026-12-06T22:00:22.255020+00:00",
   "coverage": {
     "latestInjuryReportWeek": 13,
     "currentWeekReports": 348,
-    "flaggedPlayers": 157,
+    "flaggedPlayers": 170,
     "officiallyReviewedPlayers": 48,
     "note": "Public-feed flags plus selected official-source reviews; not comprehensive current-week game-day clearance."
   },
   "sourceHashes": {
-    "sleeper_players.json": "06f2685ed9b82438dbdc179ceba841167da6f1c7448576fa0c85600d9396a8d4",
-    "injuries_2026.csv": "fc70a039dea6545c3175b481306f548030a3d71d15366518001872741358250f",
-    "injury-review.json": "da47754b91a0fc40fb2ff20bf227c2cd7a7fd17bdcf4e5d088c367ff7d23517c"
+    "sleeper_players.json": "3a8ec85feb5a75ef6b932fc86cfaeb3657bbbc1c294bec9beab68860b280c468",
+    "injuries_2026.csv": "68f3db338d50ca754c9b0e0634dba04c1d15c97e4581ec71e13798ff8c9490a1",
+    "injury-review.json": "3d42d66043ee707664aeca731d070023d128762f6d66ebfd2a8d3d7513b40925"
   },
   "players": [
     {
-      "id": "00-0036442",
-      "team": "CIN",
+      "id": "00-0039139",
+      "team": "DET",
       "reportedStatus": "Questionable",
       "injury": "Ankle",
       "outWeeks": [],
@@ -26,30 +26,24 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0037834",
-      "team": "SF",
+      "id": "00-0036442",
+      "team": "CIN",
       "reportedStatus": "Questionable",
-      "injury": "Personal",
+      "injury": "Ankle",
       "outWeeks": [],
       "sources": [
         {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -65,8 +59,24 @@
           "kind": "weekly_report",
           "title": "nflverse Week 10 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 10
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0039910",
+      "team": "WAS",
+      "reportedStatus": "Out",
+      "injury": "Ankle",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -82,13 +92,13 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -105,8 +115,24 @@
           "kind": "weekly_report",
           "title": "nflverse Week 7 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 7
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0037238",
+      "team": "ATL",
+      "reportedStatus": "Questionable",
+      "injury": "Arm",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -122,7 +148,7 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -130,7 +156,7 @@
     {
       "id": "00-0036410",
       "team": "CIN",
-      "reportedStatus": "Questionable",
+      "reportedStatus": "Out",
       "injury": "Hamstring",
       "outWeeks": [],
       "sources": [
@@ -138,14 +164,30 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0037240",
+      "team": "DET",
+      "reportedStatus": "Questionable",
+      "injury": "Arm",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -161,13 +203,13 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -181,16 +223,10 @@
       "outWeeks": [],
       "sources": [
         {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -207,54 +243,14 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0036355",
-      "team": "LAC",
-      "reportedStatus": "Questionable",
-      "injury": "Concussion",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0036875",
-      "team": "NE",
-      "reportedStatus": "Questionable",
-      "injury": "Knee",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 10 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 10
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -270,7 +266,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 6 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 6
         }
       ],
@@ -287,13 +283,13 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -310,37 +306,31 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0041438",
-      "team": "TEN",
+      "id": "00-0036875",
+      "team": "NE",
       "reportedStatus": "Questionable",
-      "injury": "Shoulder",
+      "injury": "Knee",
       "outWeeks": [],
       "sources": [
         {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
           "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
+          "title": "nflverse Week 10 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 10
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -356,8 +346,25 @@
           "kind": "weekly_report",
           "title": "nflverse Week 1 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 1
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0041438",
+      "team": "TEN",
+      "reportedStatus": "Questionable",
+      "injury": "Shoulder",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -373,236 +380,13 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0036912",
-      "team": "PHI",
-      "reportedStatus": "Questionable",
-      "injury": "Back",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0041040",
-      "team": "WAS",
-      "reportedStatus": "Out",
-      "injury": "Knee - Meniscus",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Out",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0038124",
-      "team": "GB",
-      "reportedStatus": "Questionable",
-      "injury": "Concussion",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0040129",
-      "team": "TB",
-      "reportedStatus": "Questionable",
-      "injury": "Foot",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 9 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 9
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0035700",
-      "team": "GB",
-      "reportedStatus": "Questionable",
-      "injury": "Finger",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0040663",
-      "team": "CLE",
-      "reportedStatus": "Questionable",
-      "injury": "Concussion",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0037525",
-      "team": "MIN",
-      "reportedStatus": "Questionable",
-      "injury": "Thumb",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 7 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 7
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0040242",
-      "team": "WAS",
-      "reportedStatus": "Questionable",
-      "injury": "Groin",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 11 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 11
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0031408",
-      "team": "SF",
-      "reportedStatus": "Questionable",
-      "injury": "Achilles",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0035719",
-      "team": "SF",
-      "reportedStatus": "Out",
-      "injury": "Shoulder",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Out",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0038935",
-      "team": "JAX",
-      "reportedStatus": "Out",
-      "injury": "Concussion",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Out",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -619,244 +403,218 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0040705",
-      "team": "TEN",
-      "reportedStatus": "IR",
-      "injury": "Shoulder",
-      "outWeeks": [
-        13
-      ],
-      "note": "On a list he cannot play from this week. Return date not confirmed; later weeks assume he plays.",
-      "sources": [
-        {
-          "kind": "roster_status",
-          "title": "NFL roster status via Sleeper: injured reserve",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
-        },
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Out",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ]
-    },
-    {
-      "id": "00-0041037",
-      "team": "CLE",
+      "id": "00-0036912",
+      "team": "PHI",
       "reportedStatus": "Questionable",
-      "injury": "Quadriceps",
+      "injury": "Glute",
       "outWeeks": [],
       "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0039915",
-      "team": "LAC",
+      "id": "00-0038124",
+      "team": "GB",
       "reportedStatus": "Questionable",
-      "injury": "Back",
+      "injury": "Concussion",
       "outWeeks": [],
       "sources": [
         {
           "kind": "weekly_report",
-          "title": "nflverse Week 11 injury report: Questionable",
+          "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 11
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0037741",
-      "team": "ATL",
+      "id": "00-0040129",
+      "team": "TB",
+      "reportedStatus": "Questionable",
+      "injury": "Foot",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 9 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 9
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0035700",
+      "team": "GB",
+      "reportedStatus": "Questionable",
+      "injury": "Finger",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0041040",
+      "team": "WAS",
       "reportedStatus": "Out",
-      "injury": "Hamstring",
+      "injury": "Knee - Meniscus",
       "outWeeks": [],
       "sources": [
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0038994",
+      "id": "00-0037525",
       "team": "MIN",
       "reportedStatus": "Questionable",
       "injury": "Thumb",
       "outWeeks": [],
       "sources": [
         {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0039855",
-      "team": "TB",
-      "reportedStatus": "Questionable",
-      "injury": "Knee",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0041512",
-      "team": "SEA",
-      "reportedStatus": "Out",
-      "injury": "Knee - ACL",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0036139",
-      "team": "PIT",
-      "reportedStatus": "Questionable",
-      "injury": "Knee",
-      "outWeeks": [],
-      "sources": [
-        {
           "kind": "weekly_report",
           "title": "nflverse Week 7 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 7
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0038977",
-      "team": "HOU",
+      "id": "00-0040242",
+      "team": "WAS",
       "reportedStatus": "Questionable",
+      "injury": "Groin",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 11 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 11
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0031408",
+      "team": "SF",
+      "reportedStatus": "Questionable",
+      "injury": "Achilles",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0035719",
+      "team": "SF",
+      "reportedStatus": "Out",
       "injury": "Shoulder",
       "outWeeks": [],
       "sources": [
         {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0036894",
-      "team": "PIT",
-      "reportedStatus": "Questionable",
-      "injury": "Illness",
-      "outWeeks": [],
-      "sources": [
-        {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
+          "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0040727",
+      "id": "00-0036355",
       "team": "LAC",
       "reportedStatus": "Questionable",
-      "injury": "Arm",
+      "injury": "Concussion",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0038935",
+      "team": "JAX",
+      "reportedStatus": "Out",
+      "injury": "Concussion",
       "outWeeks": [],
       "sources": [
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
+          "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -873,13 +631,276 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0033921",
+      "team": "TB",
+      "reportedStatus": "Questionable",
+      "injury": "Shoulder",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0040784",
+      "team": "CLE",
+      "reportedStatus": "Questionable",
+      "injury": "Undisclosed",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0030279",
+      "team": "SF",
+      "reportedStatus": "Questionable",
+      "injury": "Undisclosed",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0041037",
+      "team": "CLE",
+      "reportedStatus": "Questionable",
+      "injury": "Quadricep",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0041512",
+      "team": "SEA",
+      "reportedStatus": "Out",
+      "injury": "Knee - ACL",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Out",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0040730",
+      "team": "DEN",
+      "reportedStatus": "Questionable",
+      "injury": "Knee",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0039915",
+      "team": "LAC",
+      "reportedStatus": "Questionable",
+      "injury": "Back",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 11 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 11
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0037741",
+      "team": "ATL",
+      "reportedStatus": "Out",
+      "injury": "Hamstring",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Out",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0038994",
+      "team": "MIN",
+      "reportedStatus": "Questionable",
+      "injury": "Thumb",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0039855",
+      "team": "TB",
+      "reportedStatus": "Questionable",
+      "injury": "Knee",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0037816",
+      "team": "NE",
+      "reportedStatus": "Questionable",
+      "injury": "Shoulder",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0036139",
+      "team": "PIT",
+      "reportedStatus": "Questionable",
+      "injury": "Knee",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 7 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 7
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0039901",
+      "team": "BUF",
+      "reportedStatus": "Out",
+      "injury": "Coach's Decision",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0038977",
+      "team": "HOU",
+      "reportedStatus": "Questionable",
+      "injury": "Shoulder",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0040727",
+      "team": "LAC",
+      "reportedStatus": "Questionable",
+      "injury": "Back",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -896,31 +917,37 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0041395",
-      "team": "NE",
+      "id": "00-0036894",
+      "team": "PIT",
       "reportedStatus": "Questionable",
-      "injury": "Thigh",
+      "injury": "Illness",
       "outWeeks": [],
       "sources": [
         {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
+        {
           "kind": "weekly_report",
-          "title": "nflverse Week 4 injury report: Questionable",
+          "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 4
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -936,24 +963,30 @@
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0039391",
-      "team": "LAC",
-      "reportedStatus": "Out",
-      "injury": "Knee",
+      "id": "00-0036252",
+      "team": "PIT",
+      "reportedStatus": "Questionable",
+      "injury": "Foot",
       "outWeeks": [],
       "sources": [
         {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
+        {
           "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Out",
+          "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -970,7 +1003,24 @@
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0039391",
+      "team": "LAC",
+      "reportedStatus": "Out",
+      "injury": "Knee",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Out",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -987,14 +1037,31 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0041395",
+      "team": "NE",
+      "reportedStatus": "Questionable",
+      "injury": "Thigh",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 4 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 4
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1010,7 +1077,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 1 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 1
         }
       ],
@@ -1019,7 +1086,7 @@
     {
       "id": "00-0038041",
       "team": "DAL",
-      "reportedStatus": "Questionable",
+      "reportedStatus": "Out",
       "injury": "Knee",
       "outWeeks": [],
       "sources": [
@@ -1027,7 +1094,14 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Out",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1043,31 +1117,14 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0039739",
-      "team": "PIT",
-      "reportedStatus": "Questionable",
-      "injury": "Hand",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 11 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 11
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1083,31 +1140,25 @@
           "kind": "weekly_report",
           "title": "nflverse Week 11 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 11
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0036252",
+      "id": "00-0039739",
       "team": "PIT",
       "reportedStatus": "Questionable",
-      "injury": "Foot",
+      "injury": "Hand",
       "outWeeks": [],
       "sources": [
         {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
           "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
+          "title": "nflverse Week 11 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 11
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1120,16 +1171,10 @@
       "outWeeks": [],
       "sources": [
         {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -1146,8 +1191,25 @@
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0036626",
+      "team": "WAS",
+      "reportedStatus": "Questionable",
+      "injury": "Calf",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1163,7 +1225,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 10 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 10
         }
       ],
@@ -1180,7 +1242,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 8 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 8
         }
       ],
@@ -1197,7 +1259,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 10 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 10
         }
       ],
@@ -1214,7 +1276,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 5 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 5
         }
       ],
@@ -1228,16 +1290,10 @@
       "outWeeks": [],
       "sources": [
         {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -1254,8 +1310,40 @@
           "kind": "weekly_report",
           "title": "nflverse Week 11 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 11
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0041326",
+      "team": "NO",
+      "reportedStatus": "Questionable",
+      "injury": "Leg",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0039847",
+      "team": "NYG",
+      "reportedStatus": "Out",
+      "injury": "Coach's Decision",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1271,8 +1359,24 @@
           "kind": "weekly_report",
           "title": "nflverse Week 8 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 8
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0041194",
+      "team": "ATL",
+      "reportedStatus": "Out",
+      "injury": "Coach's Decision",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1288,7 +1392,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 6 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 6
         }
       ],
@@ -1297,33 +1401,22 @@
     {
       "id": "00-0039811",
       "team": "GB",
-      "reportedStatus": "Questionable",
-      "injury": "Knee",
+      "reportedStatus": "Out",
+      "injury": "Coach's Decision",
       "outWeeks": [],
       "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 9 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 9
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0037085",
-      "team": "DEN",
-      "reportedStatus": "Questionable",
-      "injury": "Thumb",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 12 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 12
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1339,8 +1432,25 @@
           "kind": "weekly_report",
           "title": "nflverse Week 11 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 11
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0037085",
+      "team": "DEN",
+      "reportedStatus": "Questionable",
+      "injury": "Thumb",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 12 injury report: Questionable",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 12
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1356,7 +1466,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 9 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 9
         }
       ],
@@ -1373,62 +1483,40 @@
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
-      "id": "00-0041550",
-      "team": "LAC",
-      "reportedStatus": "IR",
-      "injury": "Hamstring",
-      "outWeeks": [
-        13
-      ],
-      "note": "On a list he cannot play from this week. Return date not confirmed; later weeks assume he plays.",
-      "sources": [
-        {
-          "kind": "roster_status",
-          "title": "NFL roster status via Sleeper: injured reserve",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
-        },
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Out",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ]
-    },
-    {
-      "id": "00-0033858",
-      "team": "GB",
-      "reportedStatus": "Questionable",
-      "injury": "Lower Back",
+      "id": "00-0035406",
+      "team": "DEN",
+      "reportedStatus": "Out",
+      "injury": "Coach's Decision",
       "outWeeks": [],
       "sources": [
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0033858",
+      "team": "GB",
+      "reportedStatus": "Questionable",
+      "injury": "Glute",
+      "outWeeks": [],
+      "sources": [
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -1445,8 +1533,24 @@
           "kind": "weekly_report",
           "title": "nflverse Week 11 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 11
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0032392",
+      "team": "ATL",
+      "reportedStatus": "Questionable",
+      "injury": "Concussion",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1454,7 +1558,7 @@
     {
       "id": "00-0040506",
       "team": "MIN",
-      "reportedStatus": "Questionable",
+      "reportedStatus": "Out",
       "injury": "Groin",
       "outWeeks": [],
       "sources": [
@@ -1462,30 +1566,14 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0037801",
-      "team": "DAL",
-      "reportedStatus": "Out",
-      "injury": "Toe",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1501,8 +1589,31 @@
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0037801",
+      "team": "DAL",
+      "reportedStatus": "Out",
+      "injury": "Toe",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Out",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1518,7 +1629,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 5 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 5
         }
       ],
@@ -1535,7 +1646,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -1544,7 +1655,7 @@
     {
       "id": "00-0039062",
       "team": "DAL",
-      "reportedStatus": "Questionable",
+      "reportedStatus": "Out",
       "injury": "Ankle",
       "outWeeks": [],
       "sources": [
@@ -1552,7 +1663,14 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Out",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1568,7 +1686,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 7 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 7
         }
       ],
@@ -1585,7 +1703,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 7 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 7
         }
       ],
@@ -1602,8 +1720,25 @@
           "kind": "weekly_report",
           "title": "nflverse Week 11 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 11
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0039355",
+      "team": "WAS",
+      "reportedStatus": "Out",
+      "injury": "Neck",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Out",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1619,7 +1754,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
         }
       ],
@@ -1636,7 +1771,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -1653,7 +1788,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 7 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 7
         }
       ],
@@ -1670,25 +1805,8 @@
           "kind": "weekly_report",
           "title": "nflverse Week 3 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 3
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0039355",
-      "team": "WAS",
-      "reportedStatus": "Out",
-      "injury": "Neck",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Out",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -1697,14 +1815,20 @@
       "id": "00-0041099",
       "team": "NO",
       "reportedStatus": "Questionable",
-      "injury": "Thigh",
+      "injury": "Knee",
       "outWeeks": [],
       "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 5 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 5
         }
       ],
@@ -1721,13 +1845,13 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -1744,7 +1868,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -1764,20 +1888,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 3 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 3
         }
       ]
@@ -1796,20 +1920,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 3 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 3
         }
       ]
@@ -1828,14 +1952,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -1853,14 +1977,46 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        }
+      ]
+    },
+    {
+      "id": "00-0041550",
+      "team": "LAC",
+      "reportedStatus": "IR",
+      "injury": "Hamstring",
+      "outWeeks": [
+        13
+      ],
+      "note": "On a list he cannot play from this week. Return date not confirmed; later weeks assume he plays.",
+      "sources": [
+        {
+          "kind": "roster_status",
+          "title": "NFL roster status via Sleeper: injured reserve",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
+        },
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Out",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
         }
       ]
     },
@@ -1878,14 +2034,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -1903,14 +2059,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -1928,20 +2084,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
         }
       ]
@@ -1960,14 +2116,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -1985,14 +2141,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2010,20 +2166,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Doubtful",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ]
@@ -2042,14 +2198,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2067,14 +2223,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2092,20 +2248,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 6 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 6
         }
       ]
@@ -2124,14 +2280,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2149,20 +2305,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 9 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 9
         }
       ]
@@ -2181,14 +2337,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2206,14 +2362,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2231,46 +2387,23 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 9 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 9
         }
       ]
-    },
-    {
-      "id": "00-0037816",
-      "team": "NE",
-      "reportedStatus": "Questionable",
-      "injury": "Shoulder",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
       "id": "00-0038393",
@@ -2286,20 +2419,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 11 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 11
         }
       ]
@@ -2318,20 +2451,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 10 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 10
         }
       ]
@@ -2350,14 +2483,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2372,7 +2505,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
         }
       ],
@@ -2392,20 +2525,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Doubtful",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ]
@@ -2424,14 +2557,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2449,39 +2582,16 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
-    },
-    {
-      "id": "00-0040730",
-      "team": "DEN",
-      "reportedStatus": "Questionable",
-      "injury": "Knee",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
     },
     {
       "id": "00-0040734",
@@ -2497,20 +2607,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 10 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 10
         }
       ]
@@ -2529,14 +2639,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2554,20 +2664,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 6 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 6
         }
       ]
@@ -2586,20 +2696,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 9 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 9
         }
       ]
@@ -2615,25 +2725,8 @@
           "kind": "weekly_report",
           "title": "nflverse Week 9 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 9
-        }
-      ],
-      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
-    },
-    {
-      "id": "00-0036626",
-      "team": "WAS",
-      "reportedStatus": "Questionable",
-      "injury": "Calf",
-      "outWeeks": [],
-      "sources": [
-        {
-          "kind": "weekly_report",
-          "title": "nflverse Week 13 injury report: Questionable",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
-          "reportWeek": 13
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -2652,20 +2745,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 9 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 9
         }
       ]
@@ -2684,20 +2777,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ]
@@ -2716,14 +2809,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2741,14 +2834,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2766,14 +2859,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2791,14 +2884,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2816,20 +2909,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 9 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 9
         }
       ]
@@ -2845,13 +2938,13 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
         }
       ],
@@ -2871,20 +2964,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
         }
       ]
@@ -2903,14 +2996,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2928,14 +3021,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -2953,20 +3046,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 11 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 11
         }
       ]
@@ -2982,7 +3075,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
         }
       ],
@@ -2999,7 +3092,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 6 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 6
         }
       ],
@@ -3016,7 +3109,7 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -3035,20 +3128,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
         }
       ]
@@ -3064,13 +3157,13 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
         }
       ],
@@ -3087,7 +3180,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 5 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 5
         }
       ],
@@ -3107,20 +3200,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 9 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 9
         }
       ]
@@ -3136,7 +3229,7 @@
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -3155,14 +3248,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -3177,7 +3270,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 12 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 12
         }
       ],
@@ -3194,7 +3287,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 10 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 10
         }
       ],
@@ -3214,14 +3307,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -3239,20 +3332,20 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 10 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 10
         }
       ]
@@ -3268,7 +3361,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 11 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 11
         }
       ],
@@ -3288,14 +3381,14 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ]
     },
@@ -3310,7 +3403,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 10 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 10
         }
       ],
@@ -3327,7 +3420,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 2 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 2
         }
       ],
@@ -3347,20 +3440,52 @@
           "kind": "roster_status",
           "title": "NFL roster status via Sleeper: injured reserve",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "publishedDate": "2026-12-05",
-          "retrievedAt": "2026-12-05T21:49:40.270040+00:00"
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
         },
         {
           "kind": "status_feed",
           "title": "Sleeper player status (game week unspecified)",
           "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         },
         {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Out",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
+          "reportWeek": 13
+        }
+      ]
+    },
+    {
+      "id": "00-0040705",
+      "team": "TEN",
+      "reportedStatus": "IR",
+      "injury": "Shoulder",
+      "outWeeks": [
+        13
+      ],
+      "note": "On a list he cannot play from this week. Return date not confirmed; later weeks assume he plays.",
+      "sources": [
+        {
+          "kind": "roster_status",
+          "title": "NFL roster status via Sleeper: injured reserve",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publishedDate": "2026-12-06",
+          "retrievedAt": "2026-12-06T22:00:22.255020+00:00"
+        },
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
+        },
+        {
+          "kind": "weekly_report",
+          "title": "nflverse Week 13 injury report: Out",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ]
@@ -3376,7 +3501,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 8 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 8
         }
       ],
@@ -3393,7 +3518,7 @@
           "kind": "weekly_report",
           "title": "nflverse Week 7 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 7
         }
       ],
@@ -3410,8 +3535,24 @@
           "kind": "weekly_report",
           "title": "nflverse Week 6 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 6
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0032950",
+      "team": "MIN",
+      "reportedStatus": "Out",
+      "injury": "Coach's Decision",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
@@ -3424,16 +3565,10 @@
       "outWeeks": [],
       "sources": [
         {
-          "kind": "status_feed",
-          "title": "Sleeper player status (game week unspecified)",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00"
-        },
-        {
           "kind": "weekly_report",
           "title": "nflverse Week 13 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 13
         }
       ],
@@ -3450,8 +3585,24 @@
           "kind": "weekly_report",
           "title": "nflverse Week 3 injury report: Questionable",
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-          "retrievedAt": "2026-12-05T21:49:39.817089+00:00",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00",
           "reportWeek": 3
+        }
+      ],
+      "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
+    },
+    {
+      "id": "00-0028986",
+      "team": "CHI",
+      "reportedStatus": "Out",
+      "injury": "Coach's Decision",
+      "outWeeks": [],
+      "sources": [
+        {
+          "kind": "status_feed",
+          "title": "Sleeper player status (game week unspecified)",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "retrievedAt": "2026-12-06T22:00:21.690325+00:00"
         }
       ],
       "note": "Source flag requires a current-week availability check. A prior-week or week-unspecified Out flag does not establish a new absence. Points are conditional on playing."
