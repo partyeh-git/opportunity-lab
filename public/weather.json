@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T01:04:59+00:00",
+ "generatedAt": "2026-12-22T20:12:22+00:00",
  "season": 2026,
- "week": 15,
+ "week": 16,
  "source": "Open-Meteo forecast, kickoff hour + 2 hours; display only, not a projection input",
  "thresholds": {
   "rainInches": 0.1,
@@ -10,308 +10,408 @@
   "windMph": 20
  },
  "teams": {
-  "LAC": {
-   "gameId": "2026_15_SF_LAC",
-   "kickoff": "2026-12-17T20:15",
-   "stadium": "SoFi Stadium",
-   "outdoor": false,
-   "flags": [],
-   "opponent": "SF",
-   "home": true
-  },
-  "SF": {
-   "gameId": "2026_15_SF_LAC",
-   "kickoff": "2026-12-17T20:15",
-   "stadium": "SoFi Stadium",
-   "outdoor": false,
-   "flags": [],
-   "opponent": "LAC",
-   "home": false
-  },
   "PHI": {
-   "gameId": "2026_15_SEA_PHI",
-   "kickoff": "2026-12-19T17:00",
+   "gameId": "2026_16_HOU_PHI",
+   "kickoff": "2026-12-24T20:15",
    "stadium": "Lincoln Financial Field",
    "outdoor": true,
-   "flags": [],
-   "opponent": "SEA",
+   "flags": [
+    "rain"
+   ],
+   "tempF": 51,
+   "windMph": 14,
+   "gustMph": 32,
+   "precipIn": 0.41,
+   "precipChance": 98,
+   "snowIn": 0.0,
+   "opponent": "HOU",
    "home": true
   },
-  "SEA": {
-   "gameId": "2026_15_SEA_PHI",
-   "kickoff": "2026-12-19T17:00",
+  "HOU": {
+   "gameId": "2026_16_HOU_PHI",
+   "kickoff": "2026-12-24T20:15",
    "stadium": "Lincoln Financial Field",
    "outdoor": true,
-   "flags": [],
+   "flags": [
+    "rain"
+   ],
+   "tempF": 51,
+   "windMph": 14,
+   "gustMph": 32,
+   "precipIn": 0.41,
+   "precipChance": 98,
+   "snowIn": 0.0,
    "opponent": "PHI",
    "home": false
   },
-  "BUF": {
-   "gameId": "2026_15_CHI_BUF",
-   "kickoff": "2026-12-19T20:20",
-   "stadium": "Highmark Stadium",
+  "CHI": {
+   "gameId": "2026_16_GB_CHI",
+   "kickoff": "2026-12-25T13:00",
+   "stadium": "Soldier Field",
    "outdoor": true,
    "flags": [],
-   "opponent": "CHI",
+   "tempF": 33,
+   "windMph": 14,
+   "gustMph": 32,
+   "precipIn": 0.0,
+   "precipChance": 0,
+   "snowIn": 0.0,
+   "opponent": "GB",
    "home": true
   },
-  "CHI": {
-   "gameId": "2026_15_CHI_BUF",
-   "kickoff": "2026-12-19T20:20",
-   "stadium": "Highmark Stadium",
+  "GB": {
+   "gameId": "2026_16_GB_CHI",
+   "kickoff": "2026-12-25T13:00",
+   "stadium": "Soldier Field",
    "outdoor": true,
    "flags": [],
-   "opponent": "BUF",
+   "tempF": 33,
+   "windMph": 14,
+   "gustMph": 32,
+   "precipIn": 0.0,
+   "precipChance": 0,
+   "snowIn": 0.0,
+   "opponent": "CHI",
    "home": false
   },
-  "CAR": {
-   "gameId": "2026_15_CIN_CAR",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Bank of America Stadium",
+  "DEN": {
+   "gameId": "2026_16_BUF_DEN",
+   "kickoff": "2026-12-25T16:30",
+   "stadium": "Empower Field at Mile High",
    "outdoor": true,
+   "flags": [],
+   "tempF": 48,
+   "windMph": 5,
+   "gustMph": 9,
+   "precipIn": 0.0,
+   "precipChance": 0,
+   "snowIn": 0.0,
+   "opponent": "BUF",
+   "home": true
+  },
+  "BUF": {
+   "gameId": "2026_16_BUF_DEN",
+   "kickoff": "2026-12-25T16:30",
+   "stadium": "Empower Field at Mile High",
+   "outdoor": true,
+   "flags": [],
+   "tempF": 48,
+   "windMph": 5,
+   "gustMph": 9,
+   "precipIn": 0.0,
+   "precipChance": 0,
+   "snowIn": 0.0,
+   "opponent": "DEN",
+   "home": false
+  },
+  "SEA": {
+   "gameId": "2026_16_LA_SEA",
+   "kickoff": "2026-12-25T20:15",
+   "stadium": "Lumen Field",
+   "outdoor": true,
+   "flags": [],
+   "tempF": 42,
+   "windMph": 4,
+   "gustMph": 3,
+   "precipIn": 0.0,
+   "precipChance": 14,
+   "snowIn": 0.0,
+   "opponent": "LA",
+   "home": true
+  },
+  "LA": {
+   "gameId": "2026_16_LA_SEA",
+   "kickoff": "2026-12-25T20:15",
+   "stadium": "Lumen Field",
+   "outdoor": true,
+   "flags": [],
+   "tempF": 42,
+   "windMph": 4,
+   "gustMph": 3,
+   "precipIn": 0.0,
+   "precipChance": 14,
+   "snowIn": 0.0,
+   "opponent": "SEA",
+   "home": false
+  },
+  "ATL": {
+   "gameId": "2026_16_TB_ATL",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "Mercedes-Benz Stadium",
+   "outdoor": false,
+   "flags": [],
+   "opponent": "TB",
+   "home": true
+  },
+  "TB": {
+   "gameId": "2026_16_TB_ATL",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "Mercedes-Benz Stadium",
+   "outdoor": false,
+   "flags": [],
+   "opponent": "ATL",
+   "home": false
+  },
+  "BAL": {
+   "gameId": "2026_16_CLE_BAL",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "M&T Bank Stadium",
+   "outdoor": true,
+   "flags": [],
+   "tempF": 50,
+   "windMph": 8,
+   "gustMph": 13,
+   "precipIn": 0.0,
+   "precipChance": 25,
+   "snowIn": 0.0,
+   "opponent": "CLE",
+   "home": true
+  },
+  "CLE": {
+   "gameId": "2026_16_CLE_BAL",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "M&T Bank Stadium",
+   "outdoor": true,
+   "flags": [],
+   "tempF": 50,
+   "windMph": 8,
+   "gustMph": 13,
+   "precipIn": 0.0,
+   "precipChance": 25,
+   "snowIn": 0.0,
+   "opponent": "BAL",
+   "home": false
+  },
+  "IND": {
+   "gameId": "2026_16_CIN_IND",
+   "kickoff": "2026-12-26T16:30",
+   "stadium": "Lucas Oil Stadium",
+   "outdoor": false,
    "flags": [],
    "opponent": "CIN",
    "home": true
   },
   "CIN": {
-   "gameId": "2026_15_CIN_CAR",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Bank of America Stadium",
-   "outdoor": true,
-   "flags": [],
-   "opponent": "CAR",
-   "home": false
-  },
-  "GB": {
-   "gameId": "2026_15_MIA_GB",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Lambeau Field",
-   "outdoor": true,
-   "flags": [],
-   "opponent": "MIA",
-   "home": true
-  },
-  "MIA": {
-   "gameId": "2026_15_MIA_GB",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Lambeau Field",
-   "outdoor": true,
-   "flags": [],
-   "opponent": "GB",
-   "home": false
-  },
-  "HOU": {
-   "gameId": "2026_15_JAX_HOU",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Reliant Stadium",
+   "gameId": "2026_16_CIN_IND",
+   "kickoff": "2026-12-26T16:30",
+   "stadium": "Lucas Oil Stadium",
    "outdoor": false,
-   "flags": [],
-   "opponent": "JAX",
-   "home": true
-  },
-  "JAX": {
-   "gameId": "2026_15_JAX_HOU",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Reliant Stadium",
-   "outdoor": false,
-   "flags": [],
-   "opponent": "HOU",
-   "home": false
-  },
-  "NYG": {
-   "gameId": "2026_15_CLE_NYG",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "MetLife Stadium",
-   "outdoor": true,
-   "flags": [],
-   "opponent": "CLE",
-   "home": true
-  },
-  "CLE": {
-   "gameId": "2026_15_CLE_NYG",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "MetLife Stadium",
-   "outdoor": true,
-   "flags": [],
-   "opponent": "NYG",
-   "home": false
-  },
-  "PIT": {
-   "gameId": "2026_15_BAL_PIT",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Acrisure Stadium",
-   "outdoor": true,
-   "flags": [],
-   "opponent": "BAL",
-   "home": true
-  },
-  "BAL": {
-   "gameId": "2026_15_BAL_PIT",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Acrisure Stadium",
-   "outdoor": true,
-   "flags": [],
-   "opponent": "PIT",
-   "home": false
-  },
-  "TB": {
-   "gameId": "2026_15_NO_TB",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Raymond James Stadium",
-   "outdoor": true,
-   "flags": [],
-   "opponent": "NO",
-   "home": true
-  },
-  "NO": {
-   "gameId": "2026_15_NO_TB",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Raymond James Stadium",
-   "outdoor": true,
-   "flags": [],
-   "opponent": "TB",
-   "home": false
-  },
-  "TEN": {
-   "gameId": "2026_15_IND_TEN",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Nissan Stadium",
-   "outdoor": true,
    "flags": [],
    "opponent": "IND",
-   "home": true
+   "home": false
   },
-  "IND": {
-   "gameId": "2026_15_IND_TEN",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Nissan Stadium",
+  "MIA": {
+   "gameId": "2026_16_LAC_MIA",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "Hard Rock Stadium",
    "outdoor": true,
    "flags": [],
-   "opponent": "TEN",
-   "home": false
+   "tempF": 80,
+   "windMph": 6,
+   "gustMph": 6,
+   "precipIn": 0.03,
+   "precipChance": 17,
+   "snowIn": 0.0,
+   "opponent": "LAC",
+   "home": true
   },
-  "WAS": {
-   "gameId": "2026_15_ATL_WAS",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Northwest Stadium",
+  "LAC": {
+   "gameId": "2026_16_LAC_MIA",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "Hard Rock Stadium",
    "outdoor": true,
    "flags": [],
-   "opponent": "ATL",
-   "home": true
-  },
-  "ATL": {
-   "gameId": "2026_15_ATL_WAS",
-   "kickoff": "2026-12-20T13:00",
-   "stadium": "Northwest Stadium",
-   "outdoor": true,
-   "flags": [],
-   "opponent": "WAS",
-   "home": false
-  },
-  "ARI": {
-   "gameId": "2026_15_NYJ_ARI",
-   "kickoff": "2026-12-20T16:05",
-   "stadium": "State Farm Stadium",
-   "outdoor": false,
-   "flags": [],
-   "opponent": "NYJ",
-   "home": true
-  },
-  "NYJ": {
-   "gameId": "2026_15_NYJ_ARI",
-   "kickoff": "2026-12-20T16:05",
-   "stadium": "State Farm Stadium",
-   "outdoor": false,
-   "flags": [],
-   "opponent": "ARI",
-   "home": false
-  },
-  "LA": {
-   "gameId": "2026_15_DAL_LA",
-   "kickoff": "2026-12-20T16:25",
-   "stadium": "SoFi Stadium",
-   "outdoor": false,
-   "flags": [],
-   "opponent": "DAL",
-   "home": true
-  },
-  "DAL": {
-   "gameId": "2026_15_DAL_LA",
-   "kickoff": "2026-12-20T16:25",
-   "stadium": "SoFi Stadium",
-   "outdoor": false,
-   "flags": [],
-   "opponent": "LA",
-   "home": false
-  },
-  "LV": {
-   "gameId": "2026_15_DEN_LV",
-   "kickoff": "2026-12-20T16:25",
-   "stadium": "Allegiant Stadium",
-   "outdoor": false,
-   "flags": [],
-   "opponent": "DEN",
-   "home": true
-  },
-  "DEN": {
-   "gameId": "2026_15_DEN_LV",
-   "kickoff": "2026-12-20T16:25",
-   "stadium": "Allegiant Stadium",
-   "outdoor": false,
-   "flags": [],
-   "opponent": "LV",
+   "tempF": 80,
+   "windMph": 6,
+   "gustMph": 6,
+   "precipIn": 0.03,
+   "precipChance": 17,
+   "snowIn": 0.0,
+   "opponent": "MIA",
    "home": false
   },
   "MIN": {
-   "gameId": "2026_15_DET_MIN",
-   "kickoff": "2026-12-20T20:20",
+   "gameId": "2026_16_WAS_MIN",
+   "kickoff": "2026-12-26T20:00",
    "stadium": "U.S. Bank Stadium",
    "outdoor": false,
    "flags": [],
-   "opponent": "DET",
+   "opponent": "WAS",
    "home": true
   },
-  "DET": {
-   "gameId": "2026_15_DET_MIN",
-   "kickoff": "2026-12-20T20:20",
+  "WAS": {
+   "gameId": "2026_16_WAS_MIN",
+   "kickoff": "2026-12-26T20:00",
    "stadium": "U.S. Bank Stadium",
    "outdoor": false,
    "flags": [],
    "opponent": "MIN",
    "home": false
   },
-  "KC": {
-   "gameId": "2026_15_NE_KC",
-   "kickoff": "2026-12-21T20:15",
-   "stadium": "GEHA Field at Arrowhead Stadium",
+  "NO": {
+   "gameId": "2026_16_ARI_NO",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "Caesars Superdome",
+   "outdoor": false,
+   "flags": [],
+   "opponent": "ARI",
+   "home": true
+  },
+  "ARI": {
+   "gameId": "2026_16_ARI_NO",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "Caesars Superdome",
+   "outdoor": false,
+   "flags": [],
+   "opponent": "NO",
+   "home": false
+  },
+  "NYJ": {
+   "gameId": "2026_16_NE_NYJ",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "MetLife Stadium",
    "outdoor": true,
-   "flags": [
-    "wind"
-   ],
-   "tempF": 56,
-   "windMph": 20,
-   "gustMph": 40,
+   "flags": [],
+   "tempF": 49,
+   "windMph": 3,
+   "gustMph": 5,
    "precipIn": 0.0,
-   "precipChance": 0,
+   "precipChance": 12,
    "snowIn": 0.0,
    "opponent": "NE",
    "home": true
   },
   "NE": {
-   "gameId": "2026_15_NE_KC",
-   "kickoff": "2026-12-21T20:15",
-   "stadium": "GEHA Field at Arrowhead Stadium",
+   "gameId": "2026_16_NE_NYJ",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "MetLife Stadium",
+   "outdoor": true,
+   "flags": [],
+   "tempF": 49,
+   "windMph": 3,
+   "gustMph": 5,
+   "precipIn": 0.0,
+   "precipChance": 12,
+   "snowIn": 0.0,
+   "opponent": "NYJ",
+   "home": false
+  },
+  "PIT": {
+   "gameId": "2026_16_CAR_PIT",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "Acrisure Stadium",
    "outdoor": true,
    "flags": [
-    "wind"
+    "rain"
    ],
-   "tempF": 56,
-   "windMph": 20,
-   "gustMph": 40,
+   "tempF": 40,
+   "windMph": 5,
+   "gustMph": 14,
+   "precipIn": 0.18,
+   "precipChance": 20,
+   "snowIn": 0.0,
+   "opponent": "CAR",
+   "home": true
+  },
+  "CAR": {
+   "gameId": "2026_16_CAR_PIT",
+   "kickoff": "2026-12-27T13:00",
+   "stadium": "Acrisure Stadium",
+   "outdoor": true,
+   "flags": [
+    "rain"
+   ],
+   "tempF": 40,
+   "windMph": 5,
+   "gustMph": 14,
+   "precipIn": 0.18,
+   "precipChance": 20,
+   "snowIn": 0.0,
+   "opponent": "PIT",
+   "home": false
+  },
+  "LV": {
+   "gameId": "2026_16_TEN_LV",
+   "kickoff": "2026-12-27T16:05",
+   "stadium": "Allegiant Stadium",
+   "outdoor": false,
+   "flags": [],
+   "opponent": "TEN",
+   "home": true
+  },
+  "TEN": {
+   "gameId": "2026_16_TEN_LV",
+   "kickoff": "2026-12-27T16:05",
+   "stadium": "Allegiant Stadium",
+   "outdoor": false,
+   "flags": [],
+   "opponent": "LV",
+   "home": false
+  },
+  "KC": {
+   "gameId": "2026_16_SF_KC",
+   "kickoff": "2026-12-27T16:25",
+   "stadium": "GEHA Field at Arrowhead Stadium",
+   "outdoor": true,
+   "flags": [],
+   "tempF": 44,
+   "windMph": 6,
+   "gustMph": 9,
+   "precipIn": 0.0,
+   "precipChance": 0,
+   "snowIn": 0.0,
+   "opponent": "SF",
+   "home": true
+  },
+  "SF": {
+   "gameId": "2026_16_SF_KC",
+   "kickoff": "2026-12-27T16:25",
+   "stadium": "GEHA Field at Arrowhead Stadium",
+   "outdoor": true,
+   "flags": [],
+   "tempF": 44,
+   "windMph": 6,
+   "gustMph": 9,
    "precipIn": 0.0,
    "precipChance": 0,
    "snowIn": 0.0,
    "opponent": "KC",
+   "home": false
+  },
+  "DAL": {
+   "gameId": "2026_16_JAX_DAL",
+   "kickoff": "2026-12-27T20:20",
+   "stadium": "AT&T Stadium",
+   "outdoor": false,
+   "flags": [],
+   "opponent": "JAX",
+   "home": true
+  },
+  "JAX": {
+   "gameId": "2026_16_JAX_DAL",
+   "kickoff": "2026-12-27T20:20",
+   "stadium": "AT&T Stadium",
+   "outdoor": false,
+   "flags": [],
+   "opponent": "DAL",
+   "home": false
+  },
+  "DET": {
+   "gameId": "2026_16_NYG_DET",
+   "kickoff": "2026-12-28T20:15",
+   "stadium": "Ford Field",
+   "outdoor": false,
+   "flags": [],
+   "opponent": "NYG",
+   "home": true
+  },
+  "NYG": {
+   "gameId": "2026_16_NYG_DET",
+   "kickoff": "2026-12-28T20:15",
+   "stadium": "Ford Field",
+   "outdoor": false,
+   "flags": [],
+   "opponent": "DET",
    "home": false
   }
  }
